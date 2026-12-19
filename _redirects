@@ -10,6 +10,8 @@
 /bond-centre/* https://tempest07.com/bond-centre/:splat 302
 /weekly-report https://tempest07.com/weekly-report/ 302
 /weekly-report/* https://tempest07.com/weekly-report/:splat 302
+/tdld https://tempest07.com/tdld/ 302
+/tdld/* https://tempest07.com/tdld/:splat 302
 /trade-converter https://tempest07.com/trade-excel-writer/ 301
 /trade-converter/* https://tempest07.com/trade-excel-writer/:splat 301
 /trade-recorder https://tempest07.com/trade-record/ 301
