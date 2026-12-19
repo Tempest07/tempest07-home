@@ -35,7 +35,7 @@ const ROUTES = [
   },
 ];
 
-const PUBLIC_PREFIXES = ["/gateway", "/login", "/auth"];
+const PUBLIC_PREFIXES = ["/gateway", "/login", "/auth", "/tdld"];
 
 const LEGACY_ROUTES = [
   ["/trade-converter", "/trade-excel-writer"],
@@ -119,9 +119,9 @@ async function proxy(request, targetOrigin, prefix = "", env = {}, user = null) 
   if (user) {
     headers.set("x-tempest-auth", await gatewayAssertion(user, env));
     headers.set("x-tempest-user", user.username);
-    if (prefix === "/tdld" && env.TDLD_GATEWAY_TOKEN) {
-      headers.set("x-tdld-gateway-token", String(env.TDLD_GATEWAY_TOKEN).trim());
-    }
+  }
+  if (prefix === "/tdld" && env.TDLD_GATEWAY_TOKEN) {
+    headers.set("x-tdld-gateway-token", String(env.TDLD_GATEWAY_TOKEN).trim());
   }
 
   const init = {
